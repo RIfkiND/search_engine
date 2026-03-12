@@ -1,0 +1,6 @@
+[submodule "frontend_search_engine"]
+	path = frontend_search_engine
+	url = https://github.com/RIfkiND/frontend_search_engine.git
+[submodule "golang_serach_engine"]
+	path = golang_serach_engine
+	url = https://github.com/RIfkiND/golang_serach_engine.git
